@@ -1,0 +1,114 @@
+{
+  "public_source_commit": "6906ecd31a063697d66fd0d61b2d9a8d89b537d3",
+  "public_head": "e1e482eb28d35c42f392968af08e21f47f8f636c",
+  "local_source_commit": "1cb8045823db15eecbee448c8ae300c8af76bc0f",
+  "local_head": "a6681670392cd4a8b92af1b18bbf29e8d62e622e",
+  "source_tree": "46c8043108a9958437cc822e6462957eae10c52e",
+  "final_tree": "ced5855aa04e7a7f95870a4245aa59b869c199bd",
+  "paired_condition_checks": [
+    {
+      "kind": "full",
+      "round": 1,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    },
+    {
+      "kind": "full",
+      "round": 2,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    },
+    {
+      "kind": "full",
+      "round": 3,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    },
+    {
+      "kind": "incremental",
+      "round": 1,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    },
+    {
+      "kind": "incremental",
+      "round": 2,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    },
+    {
+      "kind": "incremental",
+      "round": 3,
+      "same_command": true,
+      "same_build_environment": true,
+      "same_jobs": true,
+      "same_parent_cpu_affinity": true
+    }
+  ],
+  "recorded_colcon_command": [
+    "colcon",
+    "build",
+    "--base-paths",
+    "src/drdds",
+    "src/S10_sdk_deploy",
+    "--packages-up-to",
+    "s10_sdk_deploy",
+    "--executor",
+    "sequential",
+    "--event-handlers",
+    "console_direct+",
+    "--cmake-args",
+    "-G",
+    "Unix Makefiles",
+    "-DBUILD_PLATFORM=arm",
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+    "-DBUILD_TESTING=OFF",
+    "-DPython_EXECUTABLE=/home/boomy/S10-Task02-20261206/environment/bin/python",
+    "-DPython3_EXECUTABLE=/home/boomy/S10-Task02-20261206/environment/bin/python",
+    "-DCMAKE_MAKE_PROGRAM=/home/boomy/S10-Task02-20261206/environment/bin/make"
+  ],
+  "codegen_flags": {
+    "official": {
+      "drdds": [
+        "-fPIC",
+        "-std=gnu++14",
+        "-std=gnu++17",
+        "-std=gnu11",
+        "-std=gnu99"
+      ],
+      "s10_sdk_deploy": [
+        "-DNDEBUG",
+        "-O3",
+        "-fPIC",
+        "-std=gnu++17"
+      ]
+    },
+    "minimal_9": {
+      "drdds": [
+        "-fPIC",
+        "-std=gnu++14",
+        "-std=gnu++17",
+        "-std=gnu11",
+        "-std=gnu99"
+      ],
+      "s10_sdk_deploy": [
+        "-DNDEBUG",
+        "-O3",
+        "-fPIC",
+        "-std=gnu++17"
+      ]
+    }
+  },
+  "known_secret_pattern_scan": "pass",
+  "note": "GitHub API-created commit IDs differ from the local commits because commit metadata differs; both trees are identical. Build input parameters are identical. Compiler command lines differ where source splitting, Unity, target definitions and CPU scheduling are the optimizations."
+}

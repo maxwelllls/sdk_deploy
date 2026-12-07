@@ -1,0 +1,38 @@
+{
+  "S10-minimal-vs-official.patch": {
+    "bytes": 186944,
+    "sha256": "8000fa8ce7024e223bc70076f17ac0df8e1d89d7f7da3b1a19b81aa731be6add"
+  },
+  "S10-minimal-commits.bundle": {
+    "bytes": 52111,
+    "sha256": "6b2b3567e529c37714dd1533f7c531994533953aea49b72cbfcc11cce8e62e95"
+  },
+  "S10-minimal-results.json": {
+    "bytes": 336858,
+    "sha256": "a850245f29acf139c7e6425cbc098bec110c79ad952c57c6c75a66a35a2d4ef8"
+  },
+  "S10-minimal-report.txt": {
+    "bytes": 2695,
+    "sha256": "0f7c554331411394c896968df29f208a2883a1060bfaf5c1c2f7bdb98e82b75d"
+  },
+  "S10-minimal-PR-description.txt": {
+    "bytes": 1236,
+    "sha256": "39ee625b104a29bb877b701234870e2b0c2ad1906b1078cb0b657002e862c0b8"
+  },
+  "S10-minimal-evidence.tar.gz": {
+    "bytes": 2625453,
+    "sha256": "14c7f69d755fc37916b60dc4b886da6f16f8ccc8680086aeccb5173d2801c4ba"
+  },
+  "S10-historical-evidence-783abae.tar.gz": {
+    "bytes": 3928272,
+    "sha256": "1e5dad44bce305de7f0b065459c1eab93180830c1609f4b0feccb1fbe6ab5e12"
+  },
+  "patches/0001-perf-s10-reduce-full-and-gain-only-build-work.patch": {
+    "bytes": 190052,
+    "sha256": "dc286f47d1d3e58ab1771da118e2d630c3d746cae0a4da2a74a491110d9f9377"
+  },
+  "patches/0002-docs-s10-document-native-build-reproduction-and-vali.patch": {
+    "bytes": 4976,
+    "sha256": "e74bb705c3f4cbe36a196381edead4145a413dc0f7daf501e3cd1a15ece5c2ad"
+  }
+}
